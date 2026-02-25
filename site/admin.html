@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Test Website — Admin</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">
+      <img src="assets/logo.svg" alt="Logo">
+      <span>Admin</span>
+    </a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="admin.html">Admin</a>
+    </nav>
+  </header>
+  <main class="container">
+    <h2 class="reveal">Inbox — Messages</h2>
+    <p class="description reveal" style="color:var(--muted);margin-bottom:20px">All messages received from your portfolio contact form.</p>
+    
+    <div class="info-box reveal">
+      <p style="margin:0;color:var(--accent);font-weight:600">ℹ️ Admin Access</p>
+      <p style="margin:6px 0 0;color:var(--muted);font-size:0.9rem">
+        URL format: <code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px">/admin?key=YOUR_SECRET_KEY</code><br>
+        Set environment variable <code style="background:rgba(0,0,0,0.3);padding:2px 6px;border-radius:4px">ADMIN_KEY</code> in your server before starting.
+      </p>
+    </div>
+    
+    <div id="messages" class="messages-list" style="margin-top:20px"></div>
+  </main>
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Young Architect</small>
+  </footer>
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -3,59 +3,149 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Portfolio — Young Architect</title>
+  <title>Test Website — Creative Portfolio</title>
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <div id="preloader" class="preloader">
+    <div class="preloader-inner">
+      <img src="assets/logo.svg" alt="logo" class="preloader-logo">
+      <div class="loader-bar"></div>
+    </div>
+  </div>
+
+  <div id="cursor" class="custom-cursor"></div>
+  <div id="progress" class="scroll-progress" aria-hidden="true"></div>
+
   <header class="site-header">
-    <a class="logo" href="/">
-      <img src="assets/logo.svg" alt="Logo" id="logo">
-      <span>Young Architect</span>
-    </a>
+    <div class="header-left">
+      <a class="logo" href="/">
+        <img src="assets/logo.svg" alt="Logo" id="logo">
+        <span>Test Website</span>
+      </a>
+    </div>
     <nav class="nav" id="nav">
       <a href="/site/index.html">Home</a>
-      <a href="/site/portfolio.html">Portfolio</a>
-      <a href="/site/works.html">Works</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#timeline">Timeline</a>
       <a href="/site/contact.html">Contact</a>
     </nav>
-    <button id="menuBtn" class="menu-btn">☰</button>
+    <div class="header-right">
+      <button id="themeToggle" class="theme-toggle" title="Toggle dark/light mode">🌙</button>
+      <button id="menuBtn" class="menu-btn">☰</button>
+    </div>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-content">
-        <h1>You’re 14, but your ambition isn’t.</h1>
-        <p class="lead">A young architect of his own future — maker, filmmaker, coder, artist. Building skyscrapers out of ideas.</p>
+        <p id="greeting" class="greeting reveal">Good Evening 👋</p>
+        <h1 id="nameDisplay" class="name-animate reveal">Test Website</h1>
+        <p class="lead reveal">Crafting digital experiences with code, creativity, and precision.</p>
+        <p class="subtext reveal">Full-stack developer | Filmmaker | Designer | Problem Solver</p>
         <div class="cta">
-          <a class="btn" href="portfolio.html">See Work</a>
-          <a class="btn btn-outline" href="contact.html">Get in touch</a>
+          <a class="btn" href="/site/portfolio.html">View My Work</a>
+          <a class="btn btn-outline" href="/site/contact.html">Get in touch</a>
         </div>
       </div>
-      <div class="hero-art">
-        <div class="floating-card">
+      <div class="hero-art" id="heroArt">
+        <div class="floating-card reveal">
           <img src="assets/cover.svg" alt="project"/>
         </div>
       </div>
     </section>
 
-    <section class="features">
-      <article>
-        <h3>Creative Director Brain</h3>
-        <p>Film, editing, visual storytelling.</p>
-      </article>
-      <article>
-        <h3>Board-Exam Warrior</h3>
-        <p>Study-focused discipline with long-term goals.</p>
-      </article>
-      <article>
-        <h3>Tech Hacker Vibe</h3>
-        <p>JavaScript, web development, backend basics.</p>
-      </article>
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section reveal">
+      <div class="container">
+        <h2>About Me</h2>
+        <p>I'm a passionate developer and creator who loves building things that matter. With a strong foundation in full-stack web development, I combine technical skills with creative thinking to deliver solutions that are both functional and beautiful.</p>
+        <p>When I'm not coding, you'll find me exploring new technologies, working on creative projects, or optimizing workflows for maximum impact.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills" class="skills-section">
+      <div class="container">
+        <h2 class="reveal">Skills & Expertise</h2>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Frontend</h3>
+            <div class="progress-bar">
+              <div class="progress" data-value="90"></div>
+            </div>
+            <p class="skill-text">HTML5, CSS3, JavaScript, React, Responsive Design</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Backend</h3>
+            <div class="progress-bar">
+              <div class="progress" data-value="85"></div>
+            </div>
+            <p class="skill-text">Node.js, Express, APIs, JSON, Database Design</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Design</h3>
+            <div class="progress-bar">
+              <div class="progress" data-value="88"></div>
+            </div>
+            <p class="skill-text">UI/UX, Figma, CSS Animations, Glassmorphism</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Creative</h3>
+            <div class="progress-bar">
+              <div class="progress" data-value="92"></div>
+            </div>
+            <p class="skill-text">Video Production, Editing, Storytelling, Direction</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline" class="timeline-section">
+      <div class="container">
+        <h2 class="reveal">My Journey</h2>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Started Coding</h3>
+              <p>First JavaScript project. Built a task manager app with localStorage.</p>
+              <small>2024</small>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Mastered Full-Stack</h3>
+              <p>Completed Node/Express backend. Deployed first live project.</p>
+              <small>2025</small>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>Built Portfolio</h3>
+              <p>Created this site with premium animations and a contact system.</p>
+              <small>2026</small>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <h3>What's Next?</h3>
+              <p>Full-stack projects, open-source contributions, and more innovations.</p>
+              <small>Coming...</small>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <small>© <span id="year"></span> Young Architect — Built with ambition.</small>
+    <small>© <span id="year"></span> Test Website — Built with code and creativity.</small>
   </footer>
 
   <script src="js/main.js"></script>
